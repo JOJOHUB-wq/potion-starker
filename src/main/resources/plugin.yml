@@ -1,0 +1,5 @@
+name: PotionStacker
+main: ua.jojoland.PotionStacker
+version: 1.2.0
+author: oleze_bebidjonov
+api-version: 1.21
