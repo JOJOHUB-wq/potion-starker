@@ -1,0 +1,2 @@
+# This file is used to store the cooldowns for users who have been denied.
+# The format is: <chatId>: <cooldown_end_timestamp>

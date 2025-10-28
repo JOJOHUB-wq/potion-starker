@@ -1,0 +1,5 @@
+name: TelegramVanillaLink
+version: 1.0-SNAPSHOT
+main: ua.atherium.telegramlink.TelegramVanillaLink
+api-version: 1.19
+author: oleze_bebidjonov
