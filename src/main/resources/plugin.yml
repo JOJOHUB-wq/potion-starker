@@ -1,5 +1,6 @@
-name: PotionStacker
-main: ua.jojoland.PotionStacker
-version: 1.2.0
+name: TelegramVanillaLink
+main: ua.atherium.telegramlink.TelegramVanillaLink
+version: 1.0
+api-version: 1.20
 author: oleze_bebidjonov
-api-version: 1.21
+description: Telegram bot integration for Vanilla server access and admin management.

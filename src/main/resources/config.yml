@@ -1,0 +1,21 @@
+telegram:
+  bot_token: "YOUR_BOT_TOKEN_HERE"
+
+settings:
+  messages:
+    already_registered: "✅ Вы уже зарегистрированы!"
+    not_registered: "🚫 Вы не зарегистрированы."
+    apply_button: "📨 Подать заявку на ванилу"
+    contact_admin_button: "📞 Связаться с админом"
+    application_sent: "📤 Заявка отправлена на проверку!"
+    accepted: "✅ Ваша заявка принята! IP сервера: mc.example.com"
+    denied: "❌ Ваша заявка отклонена. Причина: %reason%"
+    retry_later: "⚠️ Вы сможете подать заявку снова через %days% дн."
+  application_questions:
+    retry_days: 7
+    questions:
+      - "💬 Ваш ник в Minecraft:"
+      - "📅 Сколько вам лет?"
+      - "🎮 Почему хотите играть у нас?"
+      - "⛏ Любимый тип серверов?"
+      - "📜 Правила прочитаны?"
